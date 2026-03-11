@@ -10,7 +10,7 @@ One example on running the code:
 
 **FFNN**
 
-``python ffnn.py --hidden_dim 16 --epochs 5 --train_data training.json --val_data test.json``
+``python ffnn.py --hidden_dim 16 --epochs 5 --train_data training.json --val_data validation.json``
 
 
 **RNN**
